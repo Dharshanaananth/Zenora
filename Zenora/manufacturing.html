@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zenora Solutions — Custom packaging production, FEFCO-standard boxes, quality control, and sustainable packaging operations.">
+  <title>Packaging Solutions | Zenora — Smarter Solutions</title>
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'surface-dim': '#dadadb', 'on-primary': '#ffffff', 'on-secondary': '#ffffff',
+            'surface-container-high': '#e8e8e9', 'tertiary-fixed': '#e3e1ec',
+            'on-secondary-fixed-variant': '#474647', 'on-tertiary-fixed': '#1a1b22',
+            outline: '#807660', 'secondary-container': '#e2dfe0', 'secondary-fixed-dim': '#c8c6c7',
+            'on-error': '#ffffff', 'on-primary-fixed-variant': '#584400', 'inverse-primary': '#FAEB00',
+            'surface-tint': '#755b00', 'on-background': '#1a1c1d', 'surface-container-low': '#f3f3f4',
+            'on-error-container': '#93000a', 'on-secondary-container': '#636263', 'primary-fixed-dim': '#FAEB00',
+            tertiary: '#5d5e66', 'inverse-surface': '#2f3132', 'primary-container': '#FAEB00', primary: '#755b00',
+            'surface-container-highest': '#e2e2e3', 'surface-container': '#eeeeef', 'tertiary-container': '#c9c8d2',
+            'on-primary-container': '#695100', 'error-container': '#ffdad6', 'primary-fixed': '#FAEB00',
+            'on-secondary-fixed': '#1b1b1c', 'secondary-fixed': '#e5e2e3', error: '#ba1a1a',
+            'on-surface-variant': '#4e4632', 'on-tertiary-container': '#53545c', 'tertiary-fixed-dim': '#c6c5cf',
+            secondary: '#5f5e5f', 'outline-variant': '#d2c5ac', 'on-tertiary': '#ffffff',
+            'surface-variant': '#e2e2e3', background: '#f9f9fa', 'inverse-on-surface': '#f0f1f2',
+            surface: '#f9f9fa', 'surface-bright': '#f9f9fa', 'surface-container-lowest': '#ffffff',
+            'on-tertiary-fixed-variant': '#46464e', 'on-surface': '#1a1c1d', 'on-primary-fixed': '#241a00',
+          },
+          borderRadius: { DEFAULT: '0.125rem', lg: '0.25rem', xl: '0.5rem', full: '0.75rem' },
+          spacing: { 'stack-lg': '32px', 'stack-sm': '8px', 'margin-edge': '40px', gutter: '24px', unit: '4px', 'stack-md': '16px' },
+          fontFamily: {
+            'label-caps': ['Inter', 'sans-serif'], 'body-lg': ['Inter', 'sans-serif'], 'data-mono': ['Inter', 'sans-serif'],
+            'body-md': ['Inter', 'sans-serif'], h3: ['Montserrat', 'sans-serif'], h1: ['Montserrat', 'sans-serif'],
+            h2: ['Montserrat', 'sans-serif'], 'h1-mobile': ['Montserrat', 'sans-serif'],
+          },
+          fontSize: {
+            'label-caps': ['12px', { lineHeight: '1.0', letterSpacing: '0.1em', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '1.6', fontWeight: '400' }],
+            'data-mono': ['14px', { lineHeight: '1.4', letterSpacing: '-0.01em', fontWeight: '500' }],
+            'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+            h3: ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+            h1: ['48px', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '700' }],
+            h2: ['30px', { lineHeight: '1.2', fontWeight: '700' }],
+            'h1-mobile': ['32px', { lineHeight: '1.2', letterSpacing: '-0.01em', fontWeight: '700' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden" data-active-page="manufacturing">
+
+  <div id="navbar-root"></div>
+
+  <main class="pt-[72px] lg:pt-[80px]">
+
+    <!-- 1. HERO -->
+    <section id="hero" class="relative min-h-[520px] lg:h-[716px] flex items-center overflow-hidden bg-on-background" aria-label="Manufacturing facility">
+      <div class="absolute inset-0 z-0">
+        <img src="assets/images/solutions-hero-warehouse.png" alt="Zenora warehouse aisle with palletized corrugated boxes and fulfillment operations" class="mfg-hero-image w-full h-full object-cover object-center" loading="eager" decoding="async">
+        <div class="absolute inset-0 mfg-hero-overlay"></div>
+      </div>
+      <div class="relative z-10 px-4 sm:px-6 lg:px-margin-edge max-w-[1440px] mx-auto w-full py-16">
+        <div class="max-w-2xl reveal is-visible">
+          <span class="inline-block py-1 px-3 bg-primary-container text-on-primary-container font-label-caps text-label-caps mb-4 tracking-widest">Packaging Solutions</span>
+          <h1 class="font-h1 text-h1-mobile sm:text-h1 text-white mb-6 uppercase tracking-tight leading-tight">Premium Packaging at Scale</h1>
+          <p class="font-body-lg text-body-md sm:text-body-lg text-surface-container-high mb-8 max-w-xl">
+            Operating at the intersection of human expertise and automated precision. Zenora&rsquo;s facility is designed for maximum throughput and uncompromising quality control.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="contact.html#contact-form" class="btn-action btn-action--primary">Get a Quote</a>
+            <a href="#factory-tour" class="btn-action btn-action--outline">Explore Facility</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION NAV -->
+    <nav class="mfg-section-nav sticky z-30 bg-surface/95 backdrop-blur-md border-b border-outline-variant" aria-label="Manufacturing page sections">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-margin-edge overflow-x-auto">
+        <ul class="flex gap-1 py-2 min-w-max">
+          <li><a href="#factory-tour" class="mfg-nav-link">Factory Tour</a></li>
+          <li><a href="#infrastructure" class="mfg-nav-link">Infrastructure</a></li>
+          <li><a href="#machine-gallery" class="mfg-nav-link">Machine Gallery</a></li>
+          <li><a href="#quality-inspection" class="mfg-nav-link">Quality</a></li>
+          <li><a href="#production-capacity" class="mfg-nav-link">Statistics</a></li>
+          <li><a href="#sustainability" class="mfg-nav-link">Sustainability</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- SMART FACTORY DASHBOARD -->
+    <section id="smart-dashboard" class="py-12 lg:py-16 px-4 sm:px-6 lg:px-margin-edge bg-inverse-surface text-inverse-on-surface" aria-label="Smart factory dashboard">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 reveal">
+          <div>
+            <span class="font-label-caps text-label-caps text-primary-fixed mb-2 block tracking-widest uppercase">Live Operations</span>
+            <h2 class="font-h2 text-h2 text-white">Smart Factory Dashboard</h2>
+          </div>
+          <div class="flex items-center gap-2 font-label-caps text-[10px] text-tertiary-fixed-dim uppercase tracking-widest">
+            <span class="dashboard-pulse w-2 h-2 rounded-full bg-green-400"></span>
+            Real-time telemetry
+          </div>
+        </div>
+        <div class="dashboard-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 border border-outline/20 p-4 lg:p-6 bg-on-background/30 reveal">
+          <div class="dashboard-metric p-4 border border-outline/20 bg-on-background/40" data-dashboard-value="98" data-dashboard-suffix="%">
+            <p class="font-label-caps text-[10px] text-tertiary-fixed-dim uppercase mb-2">Machines Active</p>
+            <p class="dashboard-value font-h1 text-h1-mobile text-primary-container tabular-nums">0%</p>
+          </div>
+          <div class="dashboard-metric p-4 border border-outline/20 bg-on-background/40" data-dashboard-value="99.8" data-dashboard-suffix="%" data-dashboard-decimals="1">
+            <p class="font-label-caps text-[10px] text-tertiary-fixed-dim uppercase mb-2">Production Efficiency</p>
+            <p class="dashboard-value font-h1 text-h1-mobile text-primary-container tabular-nums">0%</p>
+          </div>
+          <div class="dashboard-metric p-4 border border-outline/20 bg-on-background/40" data-dashboard-value="18250" data-dashboard-suffix="">
+            <p class="font-label-caps text-[10px] text-tertiary-fixed-dim uppercase mb-2">Units Produced Today</p>
+            <p class="dashboard-value font-h1 text-h1-mobile text-primary-container tabular-nums">0</p>
+          </div>
+          <div class="dashboard-metric p-4 border border-outline/20 bg-on-background/40" data-dashboard-value="99.99" data-dashboard-suffix="%" data-dashboard-decimals="2">
+            <p class="font-label-caps text-[10px] text-tertiary-fixed-dim uppercase mb-2">Quality Pass Rate</p>
+            <p class="dashboard-value font-h1 text-h1-mobile text-primary-container tabular-nums">0%</p>
+          </div>
+          <div class="dashboard-metric p-4 border border-outline/20 bg-on-background/40 sm:col-span-2 lg:col-span-1" data-dashboard-value="0.01" data-dashboard-suffix="%" data-dashboard-decimals="2">
+            <p class="font-label-caps text-[10px] text-tertiary-fixed-dim uppercase mb-2">Downtime</p>
+            <p class="dashboard-value font-h1 text-h1-mobile text-primary-container tabular-nums">0%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MANUFACTURING OVERVIEW -->
+    <section class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Manufacturing overview">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div class="reveal">
+          <div class="flex items-center gap-4 mb-stack-md">
+            <div class="h-8 w-1.5 bg-primary-container"></div>
+            <h2 class="font-h2 text-h2 text-on-background uppercase tracking-tight">Packaging Operations Overview</h2>
+          </div>
+          <p class="font-body-md text-on-surface-variant mb-stack-md leading-relaxed">
+            Our packaging facility combines four production machines, spectrophotometer colour control, and lean operations to deliver FEFCO-standard boxes at scale.
+          </p>
+          <p class="font-body-md text-on-surface-variant mb-stack-lg leading-relaxed">
+            From corrugated box production to custom printed packaging and warehouse fulfillment, Zenora supports FMCG, pharma, retail, and e-commerce clients across 15+ countries.
+          </p>
+          <ul class="space-y-4">
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary-container shrink-0">check_circle</span>
+              <span class="font-body-md text-on-surface-variant">8,500+ daily packaging units capacity</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary-container shrink-0">check_circle</span>
+              <span class="font-body-md text-on-surface-variant">Up to 2500mm deckle corrugated production</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="material-symbols-outlined text-primary-container shrink-0">check_circle</span>
+              <span class="font-body-md text-on-surface-variant">FEFCO standards with spectrophotometer QC</span>
+            </li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-2 overflow-hidden border border-outline-variant rounded-lg">
+          <img src="assets/images/production-floor-adpack.png" alt="Zenora packaging operations on the production floor" class="w-full aspect-[4/3] object-cover" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- FACTORY TOUR VIDEO -->
+    <section id="factory-tour" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface" aria-label="Factory tour video">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+          <div class="reveal">
+            <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest">INSIDE ZENORA</span>
+            <h2 class="font-h2 text-h2 text-on-background mb-stack-md">Factory Tour Video</h2>
+            <p class="font-body-md text-on-surface-variant mb-stack-md">Walk through our automated production floors, quality labs, and engineering centers. See how precision manufacturing happens at industrial scale.</p>
+            <ul class="space-y-3 mb-stack-md">
+              <li class="flex items-center gap-3 font-body-md text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary-container" aria-hidden="true">check_circle</span> 120,000 sq ft of production space</li>
+              <li class="flex items-center gap-3 font-body-md text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary-container" aria-hidden="true">check_circle</span> AI-powered quality inspection lines</li>
+              <li class="flex items-center gap-3 font-body-md text-on-surface-variant text-sm"><span class="material-symbols-outlined text-primary-container" aria-hidden="true">check_circle</span> ISO-certified cleanroom facilities</li>
+            </ul>
+            <button type="button" class="js-watch-reel btn-action btn-action--primary">
+              <span class="material-symbols-outlined" aria-hidden="true">play_circle</span>
+              Watch Factory Tour
+            </button>
+          </div>
+          <button type="button" id="watch-reel-trigger" class="relative aspect-video bg-on-background/10 border border-outline-variant overflow-hidden reveal reveal-delay-1 group cursor-pointer w-full text-left" aria-label="Play factory tour video">
+            <img src="assets/images/nagpal-nataraja-machine.png" alt="Nagpal Nataraja packaging machine on the factory floor" class="w-full h-full object-cover opacity-90 transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 flex items-center justify-center bg-on-background/20">
+              <span class="material-symbols-outlined text-primary-container text-7xl transition-transform duration-300 group-hover:scale-110" aria-hidden="true">play_circle</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CORE INFRASTRUCTURE -->
+    <section id="infrastructure" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Factory infrastructure">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex items-center gap-4 mb-stack-lg reveal">
+          <div class="h-8 w-1.5 bg-primary-container"></div>
+          <h2 class="font-h2 text-h2 text-on-background uppercase tracking-tight">Core Infrastructure</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+          <article class="infra-card md:col-span-8 bg-surface-container-lowest border border-outline-variant p-stack-md flex flex-col md:flex-row gap-6 reveal">
+            <div class="w-full md:w-1/2 h-56 md:h-auto overflow-hidden border border-outline-variant">
+              <img src="assets/images/solution-fefco-box-production.png" alt="Warehouse worker scanning corrugated box stacks on a conveyor for FEFCO box production" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="w-full md:w-1/2 flex flex-col justify-center">
+              <span class="font-label-caps text-label-caps text-primary mb-2">Corrugation Line</span>
+              <h3 class="font-h3 text-h3 mb-4">FEFCO Box Production</h3>
+              <p class="text-on-surface-variant mb-4">High-volume corrugated box manufacturing up to 2500mm deckle with automated cutting and folding.</p>
+              <ul class="space-y-2 text-sm">
+                <li class="flex items-center gap-2 font-data-mono text-data-mono"><span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings:'FILL' 1">check_circle</span>Tolerance: &plusmn;0.005mm</li>
+                <li class="flex items-center gap-2 font-data-mono text-data-mono"><span class="material-symbols-outlined text-primary text-lg" style="font-variation-settings:'FILL' 1">check_circle</span>Titanium, Inconel, Al-7075</li>
+              </ul>
+            </div>
+          </article>
+          <article class="infra-card md:col-span-4 bg-surface-container-lowest border border-outline-variant p-stack-md reveal reveal-delay-1">
+            <div class="h-44 overflow-hidden mb-4 border border-outline-variant">
+              <img src="assets/images/digital-printing-machine.png" alt="Digital printing machine for custom packaging" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <span class="font-label-caps text-label-caps text-primary mb-2">Printed Packaging</span>
+            <h3 class="font-h3 text-h3 mb-2">Digital Print Line</h3>
+            <p class="text-on-surface-variant text-sm">High-precision colour printing with spectrophotometer quality control.</p>
+          </article>
+          <article class="infra-card md:col-span-4 bg-surface-container-lowest border border-outline-variant p-stack-md reveal">
+            <div class="h-44 overflow-hidden mb-4 border border-outline-variant">
+              <img src="assets/images/facility-exterior.png" alt="Zenora warehouse and facility exterior" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <span class="font-label-caps text-label-caps text-primary mb-2">Warehouse &amp; Dispatch</span>
+            <h3 class="font-h3 text-h3 mb-2">Facility &amp; Storage</h3>
+            <p class="text-on-surface-variant text-sm">Export-ready warehouse space with organized packaging inventory and dispatch bays.</p>
+          </article>
+          <article class="infra-card md:col-span-4 bg-surface-container-lowest border border-outline-variant p-stack-md reveal reveal-delay-1">
+            <div class="h-44 overflow-hidden mb-4 border border-outline-variant">
+              <img src="assets/images/production-hall-machines.png" alt="Production hall with packaging machinery" class="w-full h-full object-cover" loading="lazy">
+            </div>
+            <span class="font-label-caps text-label-caps text-primary mb-2">Production Floor</span>
+            <h3 class="font-h3 text-h3 mb-2">Multi-Line Operations</h3>
+            <p class="text-on-surface-variant text-sm">Four dedicated machines running FEFCO-standard corrugated and carton production.</p>
+          </article>
+          <article class="infra-card md:col-span-4 bg-inverse-surface text-inverse-on-surface p-stack-md flex flex-col justify-center relative overflow-hidden reveal reveal-delay-2">
+            <span class="font-label-caps text-label-caps text-primary-fixed mb-2">Smart Factory</span>
+            <h3 class="font-h3 text-h3 mb-3 text-primary-fixed">Custom Tooling Laboratory</h3>
+            <p class="text-tertiary-fixed-dim text-sm mb-4">In-house development of custom jigs and fixtures for specialized manufacturing runs.</p>
+            <button class="self-start bg-primary-container text-on-primary-container px-6 py-2 font-label-caps text-label-caps btn-push uppercase">View Lab Specs</button>
+            <span class="material-symbols-outlined absolute -right-4 -bottom-4 text-[140px] text-primary-fixed/10 pointer-events-none" style="font-variation-settings:'wght' 100">precision_manufacturing</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MACHINE GALLERY -->
+    <section id="machine-gallery" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Machine gallery">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-8 reveal">
+          <div>
+            <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Equipment</span>
+            <h2 class="font-h2 text-h2 text-on-background">Machine Gallery</h2>
+          </div>
+          <div class="flex gap-2">
+            <button type="button" class="gallery-prev w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-primary-container transition-colors" aria-label="Previous slide">
+              <span class="material-symbols-outlined">chevron_left</span>
+            </button>
+            <button type="button" class="gallery-next w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-primary-container transition-colors" aria-label="Next slide">
+              <span class="material-symbols-outlined">chevron_right</span>
+            </button>
+          </div>
+        </div>
+        <div class="machine-gallery overflow-hidden reveal">
+          <div class="machine-gallery-track flex gap-4 lg:gap-6 transition-transform duration-500 ease-out">
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden">
+              <img src="assets/images/machine-gallery-corrugation-line.png" alt="Industrial corrugation line with corrugated board production machinery" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Corrugation Line</h3><p class="text-on-surface-variant text-sm mt-1">FEFCO-standard box production at scale.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden">
+              <img src="assets/images/adpack-production-unit.png" alt="ADPACK packaging production unit" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">ADPACK Unit</h3><p class="text-on-surface-variant text-sm mt-1">Automated carton forming and packaging line.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden">
+              <img src="assets/images/nagpal-nataraja-machine.png" alt="Nagpal Nataraja packaging machine" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Nagpal Nataraja</h3><p class="text-on-surface-variant text-sm mt-1">High-capacity board processing and forming.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden">
+              <img src="assets/images/factory-floor-wide.png" alt="Wide view of packaging factory floor" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Factory Floor</h3><p class="text-on-surface-variant text-sm mt-1">Integrated production lines under one roof.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden rounded-lg">
+              <img src="assets/images/digital-printing-machine.png" alt="Digital printing machine" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Digital Printing</h3><p class="text-on-surface-variant text-sm mt-1">Custom branded box printing with colour QC.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden rounded-lg">
+              <img src="assets/images/printed-packaging-boxes.png" alt="Printed packaging boxes" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Printed Cartons</h3><p class="text-on-surface-variant text-sm mt-1">Shelf-ready branded packaging output.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden rounded-lg">
+              <img src="assets/images/ecommerce-delivery.png" alt="E-commerce packaging delivery" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">E-Commerce Mailers</h3><p class="text-on-surface-variant text-sm mt-1">Ship-ready boxes for online fulfillment.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden rounded-lg">
+              <img src="assets/images/facility-exterior.png" alt="Zenora facility exterior" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Facility Exterior</h3><p class="text-on-surface-variant text-sm mt-1">Warehouse and production building overview.</p></div>
+            </article>
+            <article class="gallery-slide shrink-0 w-[85%] sm:w-[45%] lg:w-[32%] border border-outline-variant bg-surface-container-lowest overflow-hidden rounded-lg">
+              <img src="assets/images/paper-roll-production.png" alt="Paper roll corrugation feed" class="w-full aspect-[4/3] object-cover" loading="lazy">
+              <div class="p-4"><h3 class="font-h3 text-h3 text-on-background">Paper Roll Feed</h3><p class="text-on-surface-variant text-sm mt-1">Raw kraft paper rolls for corrugation lines.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUALITY INSPECTION -->
+    <section id="quality-inspection" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface" aria-label="Quality inspection">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <div class="reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block uppercase tracking-widest">Zero Defect</span>
+          <h2 class="font-h2 text-h2 text-on-background mb-stack-md">Quality Inspection</h2>
+          <p class="font-body-md text-on-surface-variant mb-stack-md leading-relaxed">
+            Zero-defect manufacturing is not a goal — it is our standard. Every batch undergoes rigorous multi-stage inspection before leaving our facility.
+          </p>
+          <div class="space-y-6">
+            <div class="flex gap-4 border-l-2 border-primary-container pl-4">
+              <h3 class="font-h3 text-h3 text-on-background shrink-0">Testing</h3>
+              <p class="text-on-surface-variant text-sm">Destructive and non-destructive testing including tensile, fatigue, and thermal cycling.</p>
+            </div>
+            <div class="flex gap-4 border-l-2 border-primary-container pl-4">
+              <h3 class="font-h3 text-h3 text-on-background shrink-0">Inspection</h3>
+              <p class="text-on-surface-variant text-sm">CMM coordinate measuring, X-ray fluorescence, and optical surface profiling.</p>
+            </div>
+            <div class="flex gap-4 border-l-2 border-primary-container pl-4">
+              <h3 class="font-h3 text-h3 text-on-background shrink-0">Assurance</h3>
+              <p class="text-on-surface-variant text-sm">Statistical process control with automated rejection of out-of-tolerance units.</p>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4 reveal reveal-delay-2">
+          <div class="bg-surface-container-lowest p-6 border border-outline-variant text-center">
+            <span class="material-symbols-outlined text-primary-container text-4xl mb-2">biotech</span>
+            <p class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">CMM Analysis</p>
+          </div>
+          <div class="bg-surface-container-lowest p-6 border border-outline-variant text-center">
+            <span class="material-symbols-outlined text-primary-container text-4xl mb-2">radiology</span>
+            <p class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">X-Ray Inspection</p>
+          </div>
+          <div class="bg-surface-container-lowest p-6 border border-outline-variant text-center">
+            <span class="material-symbols-outlined text-primary-container text-4xl mb-2">monitoring</span>
+            <p class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">SPC Monitoring</p>
+          </div>
+          <div class="bg-surface-container-lowest p-6 border border-outline-variant text-center">
+            <span class="material-symbols-outlined text-primary-container text-4xl mb-2">task_alt</span>
+            <p class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Final Audit</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE & AFTER SUCCESS METRICS -->
+    <section id="success-metrics" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Before and after success metrics">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-10 lg:mb-stack-lg reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Transformation</span>
+          <h2 class="font-h2 text-h2 text-on-background">Before &amp; After Success Metrics</h2>
+          <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto mt-4">Measurable outcomes our partners achieve after integrating Zenora manufacturing systems.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter max-w-4xl mx-auto reveal">
+          <div class="before-after-card border border-outline-variant bg-surface-container-lowest p-8">
+            <h3 class="font-label-caps text-label-caps text-on-surface-variant mb-6 uppercase tracking-widest">Client Before Zenora</h3>
+            <ul class="space-y-4">
+              <li class="flex justify-between items-center border-b border-outline-variant/50 pb-3">
+                <span class="font-body-md text-on-surface-variant">Efficiency</span>
+                <span class="font-data-mono text-data-mono text-on-surface">85%</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-outline-variant/50 pb-3">
+                <span class="font-body-md text-on-surface-variant">Defect Rate</span>
+                <span class="font-data-mono text-data-mono text-on-surface">4%</span>
+              </li>
+              <li class="flex justify-between items-center">
+                <span class="font-body-md text-on-surface-variant">Lead Time</span>
+                <span class="font-data-mono text-data-mono text-on-surface">7 days</span>
+              </li>
+            </ul>
+          </div>
+          <div class="before-after-card border-2 border-primary-container bg-surface-container-lowest p-8 relative">
+            <span class="absolute top-4 right-4 font-label-caps text-[9px] bg-primary-container text-on-primary-container px-2 py-1 uppercase">After Zenora</span>
+            <h3 class="font-label-caps text-label-caps text-primary mb-6 uppercase tracking-widest">After Zenora</h3>
+            <ul class="space-y-4">
+              <li class="flex justify-between items-center border-b border-outline-variant/50 pb-3">
+                <span class="font-body-md text-on-surface-variant">Efficiency</span>
+                <span class="font-data-mono text-data-mono text-primary font-bold">99.8%</span>
+              </li>
+              <li class="flex justify-between items-center border-b border-outline-variant/50 pb-3">
+                <span class="font-body-md text-on-surface-variant">Defects</span>
+                <span class="font-data-mono text-data-mono text-primary font-bold">0.01%</span>
+              </li>
+              <li class="flex justify-between items-center">
+                <span class="font-body-md text-on-surface-variant">Lead Time</span>
+                <span class="font-data-mono text-data-mono text-primary font-bold">2 days</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTION CAPACITY & STATISTICS -->
+    <section id="production-capacity" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface" aria-label="Production capacity and statistics">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-10 lg:mb-stack-lg reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Scale</span>
+          <h2 class="font-h2 text-h2 text-on-background">Production Statistics</h2>
+          <p class="text-on-surface-variant max-w-xl mx-auto mt-4">Our facility operates on a 24/7 lights-out manufacturing cycle at industrial scale.</p>
+        </div>
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 lg:gap-gutter mb-12 reveal">
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-target="8500" data-stat-suffix="+">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">0</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Daily Units</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-target="4">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">0</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Production Machines</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-target="45" data-stat-suffix="+">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">0</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Team Members</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-text="24/7">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">24/7</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Operations</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-target="15" data-stat-suffix="+">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">0</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Countries Served</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-target="100" data-stat-suffix="+">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">0</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Clients Served</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-text="70%">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">70%</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Recyclable Range</div>
+          </div>
+          <div class="capacity-card bg-surface-container-lowest p-stack-md border border-outline-variant text-center" data-stat-text="99%">
+            <div class="stat-value font-h1 text-h1-mobile text-primary mb-2">99%</div>
+            <div class="font-label-caps text-label-caps text-on-surface-variant text-[10px]">Quality Pass Rate</div>
+          </div>
+        </div>
+        <div class="max-w-2xl mx-auto space-y-6 reveal reveal-delay-1">
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-label-caps text-label-caps uppercase">Daily Production Units</span>
+              <span class="font-data-mono text-data-mono">8,500+</span>
+            </div>
+            <div class="h-2 bg-surface-container-highest overflow-hidden">
+              <div class="progress-bar-fill h-full bg-primary-container" style="--bar-width: 92%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-label-caps text-label-caps uppercase">Machine Uptime</span>
+              <span class="font-data-mono text-data-mono">99.8%</span>
+            </div>
+            <div class="h-2 bg-surface-container-highest overflow-hidden">
+              <div class="progress-bar-fill h-full bg-primary-container" style="--bar-width: 99.8%"></div>
+            </div>
+          </div>
+          <div>
+            <div class="flex justify-between mb-2">
+              <span class="font-label-caps text-label-caps uppercase">Quality Pass Rate</span>
+              <span class="font-data-mono text-data-mono">99.99%</span>
+            </div>
+            <div class="h-2 bg-surface-container-highest overflow-hidden">
+              <div class="progress-bar-fill h-full bg-primary-container" style="--bar-width: 99.99%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section id="sustainability" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Sustainability and safety">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-12 reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block uppercase tracking-widest">Responsible Manufacturing</span>
+          <h2 class="font-h2 text-h2 text-on-background">Sustainability &amp; Safety</h2>
+          <div class="w-16 h-1 bg-primary-container mx-auto mt-4"></div>
+        </div>
+        <div class="sustain-grid-v3">
+          <article class="sustain-tile reveal">
+            <div class="sustain-tile__icon"><span class="material-symbols-outlined text-primary-container text-3xl" aria-hidden="true">recycling</span></div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Paper Mill Recycling</h3>
+            <p class="text-on-surface-variant text-sm">Boxes returned to recycling — supporting a circular packaging economy.</p>
+          </article>
+          <article class="sustain-tile reveal reveal-delay-1">
+            <div class="sustain-tile__icon"><span class="material-symbols-outlined text-primary-container text-3xl" aria-hidden="true">eco</span></div>
+            <h3 class="font-h3 text-base text-on-background mb-2">70% Recyclable</h3>
+            <p class="text-on-surface-variant text-sm">Majority recyclable materials across our packaging range.</p>
+          </article>
+          <article class="sustain-tile reveal reveal-delay-2">
+            <div class="sustain-tile__icon"><span class="material-symbols-outlined text-primary-container text-3xl" aria-hidden="true">health_and_safety</span></div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Safe Operations</h3>
+            <p class="text-on-surface-variant text-sm">Worker safety protocols across all packaging production lines.</p>
+          </article>
+          <article class="sustain-tile reveal reveal-delay-3">
+            <div class="sustain-tile__icon"><span class="material-symbols-outlined text-primary-container text-3xl" aria-hidden="true">precision_manufacturing</span></div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Lean Production</h3>
+            <p class="text-on-surface-variant text-sm">Efficient, organized operations with minimal material waste.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="cta" class="py-16 lg:py-24 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low" aria-label="Get started">
+      <div class="max-w-[1440px] mx-auto bg-primary-container p-10 lg:p-12 text-center relative overflow-hidden reveal">
+        <div class="relative z-10">
+          <h2 class="font-h2 text-h2 md:text-h1-mobile text-on-primary-container uppercase mb-6">Ready for Smarter Packaging?</h2>
+          <p class="text-on-primary-container/80 max-w-xl mx-auto mb-8 font-body-lg">From facility tour to custom quote — our team responds within 24 hours.</p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="contact.html#contact-form" class="btn-action btn-action--dark">Get a Quote</a>
+            <a href="tel:+918098431431" class="btn-action btn-action--outline">Call Us</a>
+          </div>
+        </div>
+        <div class="absolute inset-0 opacity-5 pointer-events-none">
+          <svg class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+            <defs><pattern id="mfg-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="black" stroke-width="1"/></pattern></defs>
+            <rect width="100%" height="100%" fill="url(#mfg-grid)"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="video-modal" class="video-modal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="video-modal-backdrop" data-close-video></div>
+    <div class="video-modal-content" role="document">
+      <button type="button" class="video-modal-close" data-close-video aria-label="Close video">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+      <h2 id="video-modal-title" class="video-modal-title">Zenora packaging reel</h2>
+      <video
+        id="video-modal-player"
+        class="reel-modal-video"
+        controls
+        playsinline
+        preload="auto"
+        controlslist="nodownload"
+      >
+        Your browser does not support HTML5 video.
+      </video>
+    </div>
+  </div>
+
+  <div id="footer-root"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/manufacturing.js"></script>
+</body>
+</html>

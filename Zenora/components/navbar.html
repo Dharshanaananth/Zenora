@@ -1,0 +1,80 @@
+<!-- Reusable Navbar — include via components.js on every page -->
+<header id="site-header" class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant transition-shadow duration-300">
+  <nav class="flex justify-between items-center px-4 sm:px-6 lg:px-margin-edge py-stack-md max-w-[1440px] mx-auto w-full">
+    <!-- Logo -->
+    <a href="index.html" class="zenora-logo shrink-0" aria-label="Zenora — Smarter Solutions">
+      <img src="assets/images/zenora-logo-transparent.png" alt="Zenora — Smarter Solutions" width="110" height="22" decoding="async" fetchpriority="high">
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden lg:flex gap-gutter items-center">
+      <a class="nav-link nav-link-animated text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="index.html" data-page="home">Overview</a>
+      <a class="nav-link nav-link-animated text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="about.html" data-page="about">Zenora Story</a>
+      <a class="nav-link nav-link-animated text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="products.html" data-page="products">Products</a>
+      <a class="nav-link nav-link-animated text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="manufacturing.html" data-page="manufacturing">Solutions</a>
+      <a class="nav-link nav-link-animated text-on-surface-variant hover:text-primary transition-colors duration-200 font-label-caps text-label-caps" href="contact.html" data-page="contact">Contact</a>
+    </div>
+
+    <!-- Desktop CTA + Mobile Toggle -->
+    <div class="flex items-center gap-2 sm:gap-3">
+      <a
+        href="tel:+918098431431"
+        class="nav-btn-call inline-flex items-center gap-2 bg-on-background text-white border border-primary-container px-5 lg:px-6 py-3 font-label-caps text-label-caps rounded-full transition-all duration-300 hover:bg-primary-container hover:text-on-background hover:scale-[1.02] active:scale-95"
+        aria-label="Call Zenora at 8098431431"
+      >
+        <span class="material-symbols-outlined text-lg leading-none" aria-hidden="true">call</span>
+        Call Us
+      </a>
+      <a href="contact.html#contact-form" class="nav-btn-quote hidden sm:inline-flex items-center justify-center bg-on-background text-primary-container border-2 border-primary-container px-5 lg:px-6 py-3 font-label-caps text-label-caps rounded-full active:scale-95 transition-all">
+        Get a Quote
+      </a>
+
+      <button
+        id="mobile-menu-toggle"
+        class="lg:hidden flex flex-col justify-center items-center w-10 h-10 hamburger rounded-full"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span class="hamburger-line block w-6 h-0.5 bg-on-background mb-1.5"></span>
+        <span class="hamburger-line block w-6 h-0.5 bg-on-background mb-1.5"></span>
+        <span class="hamburger-line block w-6 h-0.5 bg-on-background"></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Navigation Overlay -->
+<div id="mobile-nav" class="mobile-nav-overlay fixed inset-0 z-[60] lg:hidden" aria-hidden="true">
+  <div class="absolute inset-0 bg-on-background/60 backdrop-blur-sm" data-close-menu></div>
+  <div class="mobile-nav-panel absolute top-0 right-0 h-full w-[min(320px,85vw)] bg-surface shadow-2xl flex flex-col">
+    <div class="flex justify-between items-center px-6 py-5 border-b border-outline-variant">
+      <a href="index.html" class="zenora-logo" aria-label="Zenora — Smarter Solutions">
+        <img src="assets/images/zenora-logo-transparent.png" alt="Zenora — Smarter Solutions" width="110" height="22" decoding="async">
+      </a>
+      <button class="w-10 h-10 flex items-center justify-center rounded-full" aria-label="Close menu" data-close-menu>
+        <span class="material-symbols-outlined text-on-background">close</span>
+      </button>
+    </div>
+    <nav class="flex flex-col px-6 py-8 gap-6">
+      <a class="mobile-nav-link nav-link-animated font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pl-4" href="index.html" data-page="home">Overview</a>
+      <a class="mobile-nav-link nav-link-animated font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pl-4" href="about.html" data-page="about">Zenora Story</a>
+      <a class="mobile-nav-link nav-link-animated font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pl-4" href="products.html" data-page="products">Products</a>
+      <a class="mobile-nav-link nav-link-animated font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pl-4" href="manufacturing.html" data-page="manufacturing">Solutions</a>
+      <a class="mobile-nav-link nav-link-animated font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors pl-4" href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <div class="mt-auto px-6 pb-8 flex flex-col gap-3">
+      <a
+        href="tel:+918098431431"
+        class="nav-btn-call w-full inline-flex items-center justify-center gap-2 bg-on-background text-white border border-primary-container px-6 py-4 font-label-caps text-label-caps rounded-full transition-all duration-300 hover:bg-primary-container hover:text-on-background active:scale-95"
+        aria-label="Call Zenora at 8098431431"
+      >
+        <span class="material-symbols-outlined text-lg leading-none" aria-hidden="true">call</span>
+        Call Us
+      </a>
+      <a href="contact.html#contact-form" class="nav-btn-quote w-full inline-flex justify-center items-center bg-on-background text-primary-container border-2 border-primary-container px-6 py-4 font-label-caps text-label-caps rounded-full">
+        Get a Quote
+      </a>
+    </div>
+  </div>
+</div>

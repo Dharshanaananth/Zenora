@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Zenora Packaging Solutions — Corrugated boxes, duplex cartons, printed packaging, food packaging, and custom packaging for every industry.">
+  <title>Packaging Solutions | Zenora — Smarter Solutions</title>
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'surface-dim': '#dadadb',
+            'on-primary': '#ffffff',
+            'on-secondary': '#ffffff',
+            'surface-container-high': '#e8e8e9',
+            'tertiary-fixed': '#e3e1ec',
+            'on-secondary-fixed-variant': '#474647',
+            'on-tertiary-fixed': '#1a1b22',
+            outline: '#807660',
+            'secondary-container': '#e2dfe0',
+            'secondary-fixed-dim': '#c8c6c7',
+            'on-error': '#ffffff',
+            'on-primary-fixed-variant': '#584400',
+            'inverse-primary': '#FAEB00',
+            'surface-tint': '#755b00',
+            'on-background': '#1a1c1d',
+            'surface-container-low': '#f3f3f4',
+            'on-error-container': '#93000a',
+            'on-secondary-container': '#636263',
+            'primary-fixed-dim': '#FAEB00',
+            tertiary: '#5d5e66',
+            'inverse-surface': '#2f3132',
+            'primary-container': '#FAEB00',
+            primary: '#755b00',
+            'surface-container-highest': '#e2e2e3',
+            'surface-container': '#eeeeef',
+            'tertiary-container': '#c9c8d2',
+            'on-primary-container': '#695100',
+            'error-container': '#ffdad6',
+            'primary-fixed': '#FAEB00',
+            'on-secondary-fixed': '#1b1b1c',
+            'secondary-fixed': '#e5e2e3',
+            error: '#ba1a1a',
+            'on-surface-variant': '#4e4632',
+            'on-tertiary-container': '#53545c',
+            'tertiary-fixed-dim': '#c6c5cf',
+            secondary: '#5f5e5f',
+            'outline-variant': '#d2c5ac',
+            'on-tertiary': '#ffffff',
+            'surface-variant': '#e2e2e3',
+            background: '#f9f9fa',
+            'inverse-on-surface': '#f0f1f2',
+            surface: '#f9f9fa',
+            'surface-bright': '#f9f9fa',
+            'surface-container-lowest': '#ffffff',
+            'on-tertiary-fixed-variant': '#46464e',
+            'on-surface': '#1a1c1d',
+            'on-primary-fixed': '#241a00',
+          },
+          borderRadius: {
+            DEFAULT: '0.125rem',
+            lg: '0.25rem',
+            xl: '0.5rem',
+            full: '0.75rem',
+          },
+          spacing: {
+            'stack-lg': '32px',
+            'stack-sm': '8px',
+            'margin-edge': '40px',
+            gutter: '24px',
+            unit: '4px',
+            'stack-md': '16px',
+          },
+          fontFamily: {
+            'label-caps': ['Inter', 'sans-serif'],
+            'body-lg': ['Inter', 'sans-serif'],
+            'data-mono': ['Inter', 'sans-serif'],
+            'body-md': ['Inter', 'sans-serif'],
+            h3: ['Montserrat', 'sans-serif'],
+            h1: ['Montserrat', 'sans-serif'],
+            h2: ['Montserrat', 'sans-serif'],
+            'h1-mobile': ['Montserrat', 'sans-serif'],
+          },
+          fontSize: {
+            'label-caps': ['12px', { lineHeight: '1.0', letterSpacing: '0.1em', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '1.6', fontWeight: '400' }],
+            'data-mono': ['14px', { lineHeight: '1.4', letterSpacing: '-0.01em', fontWeight: '500' }],
+            'body-md': ['16px', { lineHeight: '1.5', fontWeight: '400' }],
+            h3: ['24px', { lineHeight: '1.3', fontWeight: '600' }],
+            h1: ['48px', { lineHeight: '1.1', letterSpacing: '-0.02em', fontWeight: '700' }],
+            h2: ['30px', { lineHeight: '1.2', fontWeight: '700' }],
+            'h1-mobile': ['32px', { lineHeight: '1.2', letterSpacing: '-0.01em', fontWeight: '700' }],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body class="bg-surface text-on-surface font-body-md overflow-x-hidden" data-active-page="products">
+
+  <div id="navbar-root"></div>
+
+  <main class="pt-[72px] lg:pt-[80px]">
+
+    <!-- HERO BANNER -->
+    <header class="products-hero relative min-h-[380px] lg:min-h-[440px] w-full flex items-center overflow-hidden bg-on-background" aria-label="Packaging solutions">
+      <img
+        src="assets/images/products-hero-warehouse.png"
+        alt="Cardboard boxes on a warehouse conveyor belt for packaging fulfillment"
+        class="absolute inset-0 w-full h-full object-cover opacity-55"
+        loading="eager"
+      >
+      <div class="absolute inset-0 bg-gradient-to-r from-on-background via-on-background/90 to-on-background/50"></div>
+
+      <div class="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-margin-edge w-full py-12 lg:py-16">
+        <div class="max-w-2xl reveal is-visible">
+          <span class="inline-block bg-primary-container text-on-primary-container px-3 py-1 font-label-caps text-[10px] mb-4 tracking-widest uppercase rounded-full">
+            Zenora Packaging
+          </span>
+          <h1 class="font-h1 text-h1-mobile sm:text-h1 text-white mb-4 leading-tight">
+            Packaging Solutions
+          </h1>
+          <p class="font-body-lg text-body-md sm:text-body-lg text-white/85 max-w-xl mb-8">
+            Explore our range of innovative, durable, and customizable packaging solutions designed for various industries.
+          </p>
+          <a href="#product-grid" class="inline-flex items-center gap-2 bg-primary-container text-on-primary-container px-8 py-4 font-label-caps text-label-caps btn-push industrial-shadow hover:brightness-95 transition-all rounded-full">
+            Browse Products
+            <span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-margin-edge py-8 lg:py-10">
+
+      <!-- BREADCRUMB -->
+      <nav class="mb-6" aria-label="Breadcrumb">
+        <ol id="product-breadcrumb" class="flex flex-wrap items-center gap-1.5 font-label-caps text-[11px] text-on-surface-variant uppercase tracking-wide">
+          <li><a href="index.html" class="hover:text-primary transition-colors">Home</a></li>
+          <li aria-hidden="true" class="text-outline">/</li>
+          <li id="breadcrumb-products"><span class="text-on-surface" aria-current="page">Packaging Solutions</span></li>
+          <li id="breadcrumb-category-sep" class="hidden" aria-hidden="true">/</li>
+          <li id="breadcrumb-category" class="hidden text-on-surface" aria-current="page"></li>
+        </ol>
+      </nav>
+
+      <!-- FILTERS -->
+      <section class="product-filters sticky z-40 mb-8 pb-4 bg-surface/95 backdrop-blur-md border-b border-outline-variant/60" aria-label="Product filters">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pt-2">
+          <div class="flex flex-wrap gap-2" role="group" aria-label="Filter by category">
+            <button class="category-btn filter-pill active-filter" data-category="all">All Products</button>
+            <button class="category-btn filter-pill" data-category="corrugated">Corrugated Boxes</button>
+            <button class="category-btn filter-pill" data-category="duplex">Duplex Cartons</button>
+            <button class="category-btn filter-pill" data-category="printed">Printed Packaging</button>
+            <button class="category-btn filter-pill" data-category="food">Food Packaging</button>
+            <button class="category-btn filter-pill" data-category="ecommerce">E-Commerce Packaging</button>
+            <button class="category-btn filter-pill" data-category="custom">Custom Packaging</button>
+          </div>
+          <div class="relative w-full lg:max-w-xs shrink-0">
+            <input
+              id="product-search"
+              class="w-full bg-surface-container-lowest border border-outline-variant rounded-full focus:border-primary-container focus:ring-0 text-sm font-body-md py-2.5 pl-10 pr-4"
+              placeholder="Search packaging..."
+              type="search"
+              aria-label="Search packaging products"
+            >
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg" aria-hidden="true">search</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT GRID -->
+      <section aria-labelledby="products-heading">
+        <div class="mb-6">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Our Range</span>
+          <h2 id="products-heading" class="font-h2 text-h2 text-on-background">Packaging Solutions</h2>
+          <p class="font-body-md text-on-surface-variant mt-2 max-w-2xl">FEFCO-standard boxes, custom cartons, and protective packaging built to protect products and elevate your brand.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6" id="product-grid">
+
+          <!-- Corrugated Boxes -->
+          <article class="product-card product-pack-card corrugated group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-COR-001">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">Corrugated Boxes</span>
+              <img src="assets/images/product-heavy-duty-corrugated.png" alt="Warehouse team packing and sealing heavy-duty corrugated boxes" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">Heavy-Duty Corrugated Boxes</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Double-walled brown corrugated boxes built to FEFCO standards — ideal for shipping, storage, and export.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>FEFCO-standard construction</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Up to 2500mm deckle size</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Export-ready durability</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Duplex Cartons -->
+          <article class="product-card product-pack-card duplex group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-DPX-002">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">Duplex Cartons</span>
+              <img src="assets/images/facility-exterior.png" alt="Zenora warehouse facility for duplex carton storage" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">Premium Duplex Cartons</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Rigid duplex board cartons with excellent printability for retail-ready product presentation.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>High-strength duplex board</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Retail display ready</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Custom sizes available</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Printed Packaging -->
+          <article class="product-card product-pack-card printed group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-PRT-003">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">Printed Packaging</span>
+              <img src="assets/images/digital-printing-machine.png" alt="Digital printing machine for custom branded packaging" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">Custom Printed Packaging</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Branded printed boxes with precise colour matching using spectrophotometer quality control.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Full-colour brand printing</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Spectrophotometer colour control</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Logo &amp; artwork support</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Food Packaging -->
+          <article class="product-card product-pack-card food group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-FOD-004">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">Food Packaging</span>
+              <img src="assets/images/adpack-production-unit.png" alt="ADPACK food-grade packaging production unit" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">Food-Grade Packaging</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Hygienic food-safe packaging with corrugation and buffers to secure bottles without leakage.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Food-safe materials</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Leak-proof bottle buffers</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Cold-chain compatible</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- E-Commerce Packaging -->
+          <article class="product-card product-pack-card ecommerce group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-ECM-005">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">E-Commerce Packaging</span>
+              <img src="assets/images/packaging-line-blue.png" alt="Automated packaging line for e-commerce mailer boxes" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">E-Commerce Mailer Boxes</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Ship-ready mailer boxes designed for fast packing, safe transit, and a premium unboxing experience.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Easy fold &amp; assemble</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Transit-protected design</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Branded unboxing options</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Custom Packaging -->
+          <article class="product-card product-pack-card custom group bg-surface-container-lowest border border-outline-variant/60 flex flex-col overflow-hidden rounded-lg" data-sku="PKG-CST-006">
+            <div class="aspect-[4/3] w-full overflow-hidden relative">
+              <span class="product-category-badge">Custom Packaging</span>
+              <img src="assets/images/nagpal-nataraja-machine.png" alt="Nagpal Nataraja machine for bespoke custom packaging" class="product-card-image w-full h-full object-cover" loading="lazy">
+            </div>
+            <div class="p-5 flex flex-col flex-grow">
+              <h3 class="font-h3 text-lg text-on-background mb-2 group-hover:text-primary transition-colors">Bespoke Custom Packaging</h3>
+              <p class="text-sm text-on-surface-variant mb-4 leading-relaxed">Fully tailored packaging solutions — custom sizes, buffers, and branding for your exact product requirements.</p>
+              <ul class="product-features text-xs text-on-surface-variant space-y-1.5 mb-5 flex-grow">
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Tailor-made dimensions</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>Custom corrugation &amp; buffers</li>
+                <li class="flex items-start gap-2"><span class="material-symbols-outlined text-primary-container text-base shrink-0" aria-hidden="true">check_circle</span>End-to-end design support</li>
+              </ul>
+              <div class="product-card-actions">
+                <button type="button" class="product-details-btn">View Details</button>
+                <a href="contact.html#contact-form" class="product-quote-btn inline-flex items-center justify-center gap-2 w-full bg-on-background text-white py-3 font-label-caps text-[11px] tracking-widest uppercase hover:bg-primary transition-colors rounded-full">
+                  Request Quote
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">request_quote</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <p id="product-count" class="text-center mt-6 font-label-caps text-[11px] text-on-surface-variant tracking-wide">Showing 6 packaging solutions</p>
+      </section>
+    </div>
+
+    <!-- INDUSTRIES SERVED -->
+    <section class="py-12 lg:py-16 px-4 sm:px-6 lg:px-margin-edge bg-surface-container-low border-y border-outline-variant/60" aria-labelledby="industries-heading">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-8 lg:mb-10 reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Sectors</span>
+          <h2 id="industries-heading" class="font-h2 text-h2 text-on-background">Industries We Serve</h2>
+          <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto mt-3">Explore how our corrugated boxes, printed cartons, buffers, and custom packaging fit each sector.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 lg:gap-5">
+          <article class="industry-pack-card reveal p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">restaurant</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">Food &amp; Beverage</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Food-grade corrugated cartons and leak-proof buffers for bottles, frozen, and cold-chain SKUs.</p>
+          </article>
+          <article class="industry-pack-card reveal reveal-delay-1 p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">storefront</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">FMCG</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">High-volume duplex cartons and shelf-ready printed boxes for fast-moving consumer goods.</p>
+          </article>
+          <article class="industry-pack-card reveal reveal-delay-2 p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">shopping_bag</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">Retail</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Custom printed packaging and branded duplex cartons that lift shelf presence and unboxing appeal.</p>
+          </article>
+          <article class="industry-pack-card reveal p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">shopping_cart</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">E-Commerce</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Ship-ready mailer boxes and corrugated mailers built for last-mile e-commerce fulfillment.</p>
+          </article>
+          <article class="industry-pack-card reveal reveal-delay-1 p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">medication</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">Pharmaceuticals</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Protective corrugation and custom-fit buffers for sensitive medical and wellness products.</p>
+          </article>
+          <article class="industry-pack-card reveal reveal-delay-2 p-5 bg-surface border border-outline-variant/60 rounded-lg hover:border-primary-container/50 transition-colors">
+            <span class="material-symbols-outlined text-primary-container text-3xl mb-3" aria-hidden="true">memory</span>
+            <h3 class="font-h3 text-base text-on-background mb-2">Electronics</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Shock-absorbing corrugated boxes and engineered buffers for fragile electronic goods.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE OUR PACKAGING -->
+    <section class="py-12 lg:py-16 px-4 sm:px-6 lg:px-margin-edge bg-surface" aria-labelledby="why-packaging-heading">
+      <div class="max-w-[1440px] mx-auto">
+        <div class="text-center mb-8 lg:mb-10 reveal">
+          <span class="font-label-caps text-label-caps text-primary mb-2 block tracking-widest uppercase">Product Quality</span>
+          <h2 id="why-packaging-heading" class="font-h2 text-h2 text-on-background">Why Choose Our Packaging</h2>
+          <p class="font-body-md text-on-surface-variant max-w-2xl mx-auto mt-3">Material standards, design support, and delivery reliability built into every product line.</p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-5">
+          <article class="why-pack-card reveal p-6 bg-surface-container-lowest border border-outline-variant/60 rounded-lg text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-container/15 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">layers</span>
+            </div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Premium Quality Materials</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Durable corrugated and duplex board with FEFCO-standard production — deckle sizes up to 2500&nbsp;mm.</p>
+          </article>
+          <article class="why-pack-card reveal reveal-delay-1 p-6 bg-surface-container-lowest border border-outline-variant/60 rounded-lg text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-container/15 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">design_services</span>
+            </div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Custom Design Support</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Spectrophotometer-checked print colours, custom sizing, and branding for every SKU.</p>
+          </article>
+          <article class="why-pack-card reveal reveal-delay-2 p-6 bg-surface-container-lowest border border-outline-variant/60 rounded-lg text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-container/15 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">local_shipping</span>
+            </div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Fast Delivery</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Reliable production and logistics ensuring your packaging arrives on schedule.</p>
+          </article>
+          <article class="why-pack-card reveal reveal-delay-3 p-6 bg-surface-container-lowest border border-outline-variant/60 rounded-lg text-center">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-full bg-primary-container/15 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary text-2xl" aria-hidden="true">eco</span>
+            </div>
+            <h3 class="font-h3 text-base text-on-background mb-2">Eco-Friendly Solutions</h3>
+            <p class="text-sm text-on-surface-variant leading-relaxed">Recyclable materials with paper mill recycling — 70% recyclable packaging range.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM PACKAGING CTA -->
+    <section class="packaging-cta relative py-14 lg:py-20 px-4 sm:px-6 lg:px-margin-edge bg-inverse-surface overflow-hidden" aria-label="Custom packaging enquiry">
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <img src="assets/images/production-floor-adpack.png" alt="" class="w-full h-full object-cover" aria-hidden="true">
+      </div>
+      <div class="relative z-10 max-w-[1440px] mx-auto text-center reveal">
+        <h2 class="font-h2 text-h2 md:text-[2.25rem] text-white mb-4">Need Custom Packaging Solutions?</h2>
+        <p class="font-body-lg text-body-md text-tertiary-fixed-dim max-w-2xl mx-auto mb-8">
+          We help businesses create packaging that protects products and strengthens brand identity.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="contact.html#contact-form" class="inline-flex justify-center bg-primary-container text-on-primary-container px-10 py-4 font-label-caps text-label-caps btn-push industrial-shadow rounded-full hover:brightness-95 transition-all">
+            Request a Quote
+          </a>
+          <a href="contact.html" class="inline-flex justify-center border-2 border-white/60 text-white px-10 py-4 font-label-caps text-label-caps hover:bg-white hover:text-on-background transition-all rounded-full">
+            Contact Us
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="product-detail-modal" class="product-modal" hidden aria-hidden="true" role="dialog" aria-labelledby="product-modal-title">
+    <div class="product-modal__backdrop" data-close-product-modal></div>
+    <div class="product-modal__panel">
+      <button type="button" class="product-modal__close" data-close-product-modal aria-label="Close product details">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+      <img data-modal-image src="" alt="" class="w-full aspect-[16/9] object-cover">
+      <div class="p-6">
+        <span data-modal-category class="inline-block text-[10px] font-label-caps tracking-widest uppercase text-primary mb-2"></span>
+        <h2 id="product-modal-title" data-modal-title class="font-h2 text-h2 text-on-background mb-3"></h2>
+        <p data-modal-summary class="font-body-md text-on-surface-variant mb-5"></p>
+        <h3 class="font-label-caps text-label-caps text-on-background mb-3">Specifications</h3>
+        <div data-modal-specs class="mb-5"></div>
+        <h3 class="font-label-caps text-label-caps text-on-background mb-3">Key Features</h3>
+        <ul data-modal-features class="space-y-2 mb-6"></ul>
+        <a href="contact.html#contact-form" class="btn-action btn-action--primary w-full">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer-root"></div>
+
+  <script src="js/components.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/product-catalog.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

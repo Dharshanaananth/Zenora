@@ -1,0 +1,23 @@
+{
+  "name": "zenora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "serve dist -p 3456"
+  },
+  "dependencies": {
+    "libphonenumber-js": "^1.13.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.5.2",
+    "serve": "^14.2.4",
+    "vite": "^6.3.5"
+  }
+}
